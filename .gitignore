@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.pyc
+.ipynb_checkpoints/
+outputs_f3/
+outputs_finding4/
+.DS_Store
+Thumbs.db
+~$*.xlsx
